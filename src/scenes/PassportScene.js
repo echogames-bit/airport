@@ -104,7 +104,7 @@ export default class PassportScene extends Phaser.Scene {
     this.stampObjs = L.stamps.map((s) => {
       g.fillStyle(0x37474f).fillRoundedRect(s.x - 55, s.y + 22, 110, 26, 10);
       const key = 'stamp_' + s.t;
-      const img = this.add.image(s.x, s.y, key).setDepth(8).setScale(1.15);
+            const img = this.add.image(s.x, s.y, 'stamp_' + s.t).setDepth(8).setScale(1.15);
       img.setData('type', s.t);
       img.setData('home', { x: s.x, y: s.y });
       return img;
